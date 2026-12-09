@@ -1,12 +1,12 @@
 {
-  "name": "APNAR-WORKER-NAME",
+  "name": "nfpay",
   "main": "index.js",
   "compatibility_date": "2025-01-01",
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "APNAR-D1-NAME",
-      "database_id": "APNAR-D1-ID"
+      "database_name": "nfpay",
+      "database_id": "2c5379fd-08a4-4bcb-a2c6-205cfc95e3ad"
     }
   ]
 }
