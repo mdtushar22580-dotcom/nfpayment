@@ -1,0 +1,12 @@
+{
+  "name": "APNAR-WORKER-NAME",
+  "main": "index.js",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "APNAR-D1-NAME",
+      "database_id": "APNAR-D1-ID"
+    }
+  ]
+}
